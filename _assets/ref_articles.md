@@ -22,5 +22,6 @@ nocite: |
     @LoucaoJr:2021,
     @behlingFejerMonotonicityOptimization2024,
     @barrosNewOperatorDesigns2026,
+    @behlingBasisPursuitInconsistent2025,
 
 ...
