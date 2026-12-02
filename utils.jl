@@ -155,7 +155,7 @@ end
               <div class=card-body>
                 <h4 class="card-title exp-title text-muted mt-0 mb-1">$title</h4>
                 <h4 class="card-title exp-company text-muted my-0">$company</h4>
-                <div class="text-muted exp-meta">$from – $to
+                <div class="text-muted exp-meta">$(isempty(to) ? from : "$from – $to")
                   <span class=middot-divider></span><span>$location</span>
                 </div>
                 <div class=card-text>""") * descr * html("""
@@ -196,8 +196,7 @@ end
     parts = [title]
     !isempty(level) && push!(parts, "level $level")
     if !isempty(from)
-        to_str = isempty(to) ? "Present" : to
-        push!(parts, "$from&ndash;$to_str")
+        push!(parts, isempty(to) ? "$from" : "$from&ndash;$to")
     end
 
     text = join(parts, ", ")

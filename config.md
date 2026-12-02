@@ -1,7 +1,7 @@
 +++
 author = "Luiz-Rafael Santos"
 shortauthor = "L.-R. Santos"
-jobtitle = "Assistant Professor"
+jobtitle = "Associate Professor"
 
 mintoclevel = 2
 ignore = ["node_modules/", "franklin", "franklin.pub"]
